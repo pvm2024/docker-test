@@ -7,4 +7,4 @@ WORKDIR /usr/app/
 
 EXPOSE 8080
 
-ENTRYPOINT [ "Java","-jar","demo-app.jar" ]
+ENTRYPOINT [ "java","-jar","demo-app.jar" ]
